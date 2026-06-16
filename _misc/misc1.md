@@ -1,7 +1,8 @@
 ---
 title: "Me riding bicycle on campus"
-excerpt: "This photo was taken in the Fall 2023 by a WashU photographer. <br/><img src='https://carole-margay.github.io/GitHub.io/images/mebicycle.jpg'>"
-collection: portfolio
+excerpt: "This photo was taken in the Fall 2023 by a WashU photographer. <br/><img src='https://carole-margay.github.io/GitHub.io/images/mebicycle.jpg' width=500x height=600px>"
+collection: misc
+permalink: /misc/misc1
 ---
 <img src='https://carole-margay.github.io/GitHub.io/images/mebicycle.jpg'>
 
