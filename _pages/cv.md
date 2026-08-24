@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Pdf version](CV_ZZJ_202667.pdf) updated 2026-06-07.
+[Pdf version](CV_ZZJ_2026729.pdf) updated 2026-07-29.
 
 Education
 ======
