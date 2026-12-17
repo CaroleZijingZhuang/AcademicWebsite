@@ -4,7 +4,7 @@ collection: publications
 category: preprints
 permalink: /publications/Delta_Hess
 venue: https://arxiv.org/abs/2612.23569
-paperurl: Delta_Paper.pdf
+paperurl: 'Delta_Paper.pdf'
 bibtexurl: 'bibtexDelta.bib'
 date: 2026-12-16
 ---
