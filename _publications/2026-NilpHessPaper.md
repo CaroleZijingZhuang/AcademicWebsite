@@ -2,7 +2,7 @@
 title: Type A Nilpotent Hessenberg varieties with Hessenberg function $$h(i)\le i+1$$
 collection: publications
 category: preprints
-permalink: /publication/nilp_hess_paper
+permalink: /publications/nilp_hess_paper
 venue: arxiv.org/abs/2607.25520
 date: 2026-07-28
 paperurl: NilpHessPaper.pdf
